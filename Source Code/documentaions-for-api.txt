@@ -1,0 +1,7 @@
+port 5059
+
+using swagger
+{{baseurl}}/swagger/index.html
+
+using postman
+Test-Api-Postman.json

@@ -1,0 +1,324 @@
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\appsettings.Development.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\appsettings.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\Test-Api.staticwebassets.endpoints.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\Test-Api.exe
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\Test-Api.deps.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\Test-Api.runtimeconfig.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\Test-Api.pdb
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.csproj.AssemblyReference.cache
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\rpswa.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.GeneratedMSBuildEditorConfig.editorconfig
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.AssemblyInfoInputs.cache
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.AssemblyInfo.cs
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.csproj.CoreCompileInputs.cache
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.MvcApplicationPartsAssemblyInfo.cs
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.MvcApplicationPartsAssemblyInfo.cache
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\scopedcss\bundle\Test-Api.styles.css
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\staticwebassets.build.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\staticwebassets.build.json.cache
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\staticwebassets.development.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\swae.build.ex.cache
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.csproj.Up2Date
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\refint\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.pdb
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\Test-Api.genruntimeconfig.cache
+F:\Work\Technical Test\Day 1 BTS\Test-Api\Test-Api\obj\Debug\net10.0\ref\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\appsettings.Development.json
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\appsettings.json
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Test-Api.staticwebassets.endpoints.json
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Test-Api.exe
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Test-Api.deps.json
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Test-Api.runtimeconfig.json
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Test-Api.pdb
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.OpenApi.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.csproj.AssemblyReference.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\rpswa.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.GeneratedMSBuildEditorConfig.editorconfig
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.AssemblyInfoInputs.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.AssemblyInfo.cs
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.csproj.CoreCompileInputs.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.MvcApplicationPartsAssemblyInfo.cs
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.MvcApplicationPartsAssemblyInfo.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\rjimswa.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\scopedcss\bundle\Test-Api.styles.css
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\staticwebassets.build.json
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\staticwebassets.build.json.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\staticwebassets.development.json
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\swae.build.ex.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.csproj.Up2Date
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\refint\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.pdb
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\Test-Api.genruntimeconfig.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\ref\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Azure.Core.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Azure.Identity.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Humanizer.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Mono.TextTemplating.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.CodeDom.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Composition.Convention.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Composition.Hosting.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Composition.Runtime.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Composition.TypedParts.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Drawing.Common.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Memory.Data.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Runtime.Caching.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Security.Permissions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\System.Windows.Extensions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\MySqlConnector.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+F:\Work\Technical Test\Day 1 BTS\test-api\bin\Debug\net10.0\Test-Api-Postman.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\appsettings.Development.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\appsettings.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Test-Api-Postman.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Test-Api.staticwebassets.endpoints.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Test-Api.exe
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Test-Api.deps.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Test-Api.runtimeconfig.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Test-Api.pdb
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Azure.Core.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Azure.Identity.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Humanizer.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.OpenApi.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Microsoft.Win32.SystemEvents.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Mono.TextTemplating.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\MySqlConnector.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Pomelo.EntityFrameworkCore.MySql.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.CodeDom.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Composition.Convention.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Composition.Hosting.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Composition.Runtime.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Composition.TypedParts.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Drawing.Common.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Memory.Data.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Runtime.Caching.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Security.Permissions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\System.Windows.Extensions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\bin\Debug\net10.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.csproj.AssemblyReference.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\rpswa.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.GeneratedMSBuildEditorConfig.editorconfig
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.AssemblyInfoInputs.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.AssemblyInfo.cs
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.csproj.CoreCompileInputs.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.MvcApplicationPartsAssemblyInfo.cs
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.MvcApplicationPartsAssemblyInfo.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\rjimswa.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\scopedcss\bundle\Test-Api.styles.css
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\staticwebassets.build.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\staticwebassets.build.json.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\staticwebassets.development.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\swae.build.ex.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.csproj.Up2Date
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\refint\Test-Api.dll
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.pdb
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\Test-Api.genruntimeconfig.cache
+F:\Work\Technical Test\Day 1 BTS\test-api\Source Code\obj\Debug\net10.0\ref\Test-Api.dll
